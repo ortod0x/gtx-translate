@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- * Language table for gtranslate.
+ * Language table for gtx-translate.
  *
  * Source of truth: the live listing at
  *
