@@ -2,16 +2,16 @@
 "use strict";
 
 /**
- * gtranslate CLI
+ * gtx-translate CLI
  *
- *   gtranslate "hello world"                 # auto -> en
- *   gtranslate -t ja "good morning"          # -> Japanese
- *   gtranslate -s en -t es -d "bank"         # dictionary mode
- *   gtranslate -r "今日はいい天気です"        # transliteration
- *   gtranslate -f notes.txt -t fr            # translate a file
- *   gtranslate --detect "bonjour le monde"   # language detection
- *   gtranslate --langs                       # list supported languages
- *   gtranslate --tts -t ja "こんにちは" -o out.mp3
+ *   gtx-translate "hello world"                 # auto -> en
+ *   gtx-translate -t ja "good morning"          # -> Japanese
+ *   gtx-translate -s en -t es -d "bank"         # dictionary mode
+ *   gtx-translate -r "今日はいい天気です"        # transliteration
+ *   gtx-translate -f notes.txt -t fr            # translate a file
+ *   gtx-translate --detect "bonjour le monde"   # language detection
+ *   gtx-translate --langs                       # list supported languages
+ *   gtx-translate --tts -t ja "こんにちは" -o out.mp3
  */
 
 const fs = require("node:fs");
@@ -41,10 +41,10 @@ Options:
       --version         show version
 
 Examples:
-  gtranslate "good morning" -t ja
-  gtranslate -s en -t es -d bank
-  echo "bonjour" | gtranslate -t en
-  gtranslate -f README.md -t de -o README.de.md
+  gtx-translate "good morning" -t ja
+  gtx-translate -s en -t es -d bank
+  echo "bonjour" | gtx-translate -t en
+  gtx-translate -f README.md -t de -o README.de.md
 `;
 
 function parseArgs(argv) {
