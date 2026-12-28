@@ -1,0 +1,46 @@
+{
+  "name": "gtx-translate",
+  "version": "0.1.0",
+  "description": "A free and unlimited API for Google Translate. No API key, no billing, no token.",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "bin": {
+    "gtx-translate": "bin/gtranslate.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "google-translate",
+    "translate",
+    "translation",
+    "translator",
+    "language",
+    "i18n",
+    "l10n",
+    "detect",
+    "tts",
+    "dictionary",
+    "transliteration",
+    "gtx"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "ortod0x"
+  },
+  "homepage": "https://github.com/ortod0x/gtx-translate#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ortod0x/gtx-translate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ortod0x/gtx-translate/issues"
+  }
+}
