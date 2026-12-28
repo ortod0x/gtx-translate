@@ -1,11 +1,11 @@
 {
   "name": "gtx-translate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A free and unlimited API for Google Translate. No API key, no billing, no token.",
   "main": "src/index.js",
   "types": "types/index.d.ts",
   "bin": {
-    "gtx-translate": "bin/gtranslate.js"
+    "gtx-translate": "bin/gtx-translate.js"
   },
   "files": [
     "src/",
