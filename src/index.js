@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- * gtranslate — client for Google Translate's free web endpoint.
+ * gtx-translate — client for Google Translate's free web endpoint.
  *
  * The web app at translate.google.com calls:
  *
@@ -66,7 +66,7 @@ class Client {
     this.langList = this.host + "/translate_a/l";
     this.fetch = opts.fetch ?? globalThis.fetch;
     if (typeof this.fetch !== "function") {
-      throw new Error("gtranslate needs fetch (Node 18+, Bun, Deno, or pass opts.fetch)");
+      throw new Error("gtx-translate needs fetch (Node 18+, Bun, Deno, or pass opts.fetch)");
     }
     this.headers = {
       "User-Agent": opts.userAgent ?? DEFAULT_UA,
